@@ -109,15 +109,3 @@ Orca 沒用嗎？也不是。worktree 隔離是真的，遠端監控很方便，
 - Claude Code 安全文件：https://docs.anthropic.com/en/docs/claude-code/security
 
 issue 是使用者回報，沒有經過獨立重現，部分已經修正；repo 的數字來自不同日期，每天都在變。
-
----
-
-## SEO 設定
-
-| 欄位 | 內容 |
-| --- | --- |
-| 標題 | Orca ADE 評測：信任真的是基礎設施嗎？ |
-| Meta description | Orca ADE 說平行 AI 的信任來自基礎設施，但它自己的 repo 卻有工作被清掉、失敗被藏起來和 Yolo 預設權限，文末附上使用建議。 |
-| Slug | orca-ade-trust-infrastructure |
-| 核心關鍵字 | Orca ADE、Orca ADE 評測、平行 AI agent、git worktree |
-| 內部連結 | RSI 文章，錨文字「遞迴自我改進」 |

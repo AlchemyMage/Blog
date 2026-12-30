@@ -75,15 +75,3 @@ Launchpad 其實是 Lifestyle Business Academy 的入口，那是 6 個月、有
 - 延伸閱讀：《The Mom Test》（Rob Fitzpatrick）、《Obviously Awesome》（April Dunford）、《$100M Offers》（Alex Hormozi）、《一人公司》（Paul Jarvis）
 
 價格和日期以 2026 年 12 月官方頁面為準，報名前請再確認。工程師的例子和試算是我自己的推演，並非課程內容。
-
----
-
-## SEO 設定
-
-| 欄位 | 內容 |
-| --- | --- |
-| 標題 | Ali Abdaal vs 艾琳毛巾：變現課程比較 |
-| Meta description | Ali Abdaal 的 Launchpad 和艾琳毛巾的影響力變現課，教的步驟幾乎一樣，差在客戶從哪裡來。價格、退費機制和各自適合哪種人一次看懂。 |
-| Slug | ali-abdaal-vs-erin-vincent-monetization-course |
-| 核心關鍵字 | Ali Abdaal、Launchpad Challenge、艾琳毛巾、影響力變現課程 |
-| 內部連結 | Orca ADE 文章，錨文字「Claude Code 自動剪輯」 |
